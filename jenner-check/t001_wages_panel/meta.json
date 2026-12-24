@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_wages_panel",
+  "source_file": "wages.sas",
+  "source_blob_sha": "81c4f949c527b59722e90db75fdaf097d8662fe0",
+  "source_commit": "f41cbc554f058dd58fc50e35e883914d5c3eab7e",
+  "notes": "Wage panel preparation (id/year panel build, merge, log wage) and the closing PROC PANEL RanOne/RanTwo model; the H:\\ wage.dat infile replaced by 102 inline mock rows, everything else as written."
+}
